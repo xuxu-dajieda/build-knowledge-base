@@ -1,0 +1,4 @@
+interface:
+  display_name: "从零建立知识库"
+  short_description: "读资料、逐轮了解你，并建成可持续更新的本地知识库"
+  default_prompt: "帮我从零建一个知识库。先了解我在做什么，再看我手头的资料。"
